@@ -26,7 +26,7 @@ PhishX is a product currently in active development. It is intended to become a 
 
 ## Get in touch
 
-Interested in seeing a live demo of PhishX? Reach out at aboodolofi20@gmail.com to request one.
+Interested in seeing a live demo of PhishX? Reach out at ali.naif04@gmail.com to request one.
 
 ## Documentation Navigation
 
